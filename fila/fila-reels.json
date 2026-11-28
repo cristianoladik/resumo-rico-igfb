@@ -8917,7 +8917,7 @@
       "id": "reel-20261128-1400-77ead905a5",
       "data": "2026-11-28",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Codigos do Milhao 07 - Moeda e combinado.mp4",
         "sha256": "77ead905a586645f20f4bdc333b93414696b034de108b344d025944b8306aaf3"
@@ -8930,12 +8930,17 @@
       },
       "instagram": {
         "legenda": "A nota que tá na sua carteira só vale porque todo mundo combinou que vale.\n\nParece papo de filósofo, mas é um código do livro Os Códigos do Milhão.\n\nParece pouco.\n\nMas é essa frase que decide o que você faz com o próximo salário.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18151932652642524",
+        "publicado_em": "2026-11-28T16:33:49.310338-03:00"
       },
       "facebook": {
         "legenda": "A nota que tá na sua carteira só vale porque todo mundo combinou que vale.\n\nParece papo de filósofo, mas é um código do livro Os Códigos do Milhão.\n\nParece pouco.\n\nMas é essa frase que decide o que você faz com o próximo salário.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1050504644745607",
+        "publicado_em": "2026-11-28T16:34:06.370856-03:00"
+      },
+      "concluido_em": "2026-11-28T16:34:06.380489-03:00"
     },
     {
       "id": "reel-20261128-1700-dd213ebe56",
