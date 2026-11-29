@@ -9007,7 +9007,7 @@
       "id": "reel-20261129-0800-4ee60bd447",
       "data": "2026-11-29",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mais Esperto que o Diabo 07 - Sete regras contra o piloto automatico.mp4",
         "sha256": "4ee60bd447d1e3c98765ee8be8e21ad2cb7bc2c557d4775d5fcbde8eed277fb7"
@@ -9020,12 +9020,17 @@
       },
       "instagram": {
         "legenda": "Sete regras.\n\nSó sete.\n\nE elas tiram você do piloto automático.\n\nEstão no livro Mais Esperto que o Diabo.\n\nNormalmente, é justo essa que está faltando.\n\nAplica ela numa escolha pequena amanhã cedo, e repara no que muda.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18082071149737678",
+        "publicado_em": "2026-11-29T09:31:27.057086-03:00"
       },
       "facebook": {
         "legenda": "Sete regras.\n\nSó sete.\n\nE elas tiram você do piloto automático.\n\nEstão no livro Mais Esperto que o Diabo.\n\nNormalmente, é justo essa que está faltando.\n\nAplica ela numa escolha pequena amanhã cedo, e repara no que muda.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1143695711716005",
+        "publicado_em": "2026-11-29T09:31:39.289712-03:00"
+      },
+      "concluido_em": "2026-11-29T09:31:39.302045-03:00"
     },
     {
       "id": "reel-20261129-1100-956fefb48b",
