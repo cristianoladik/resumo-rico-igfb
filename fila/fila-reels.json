@@ -9037,7 +9037,7 @@
       "id": "reel-20261129-1100-956fefb48b",
       "data": "2026-11-29",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 07 - O primeiro nao.mp4",
         "sha256": "956fefb48b5677145a1bbf9e3a1f69132789fe331fcdd2c4e1071e70eced3474"
@@ -9050,12 +9050,17 @@
       },
       "instagram": {
         "legenda": "O não mais importante da sua vida financeira é o que você diz pra você mesmo.\n\nNão pro impulso.\n\nEssa lição está no livro Me Poupe!\n\nO maior obstáculo quase sempre é a própria pessoa.\n\nE o objetivo disso tudo é evitar a frustração.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17915279736660453",
+        "publicado_em": "2026-11-29T12:28:07.552777-03:00"
       },
       "facebook": {
         "legenda": "O não mais importante da sua vida financeira é o que você diz pra você mesmo.\n\nNão pro impulso.\n\nEssa lição está no livro Me Poupe!\n\nO maior obstáculo quase sempre é a própria pessoa.\n\nE o objetivo disso tudo é evitar a frustração.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2146707822615684",
+        "publicado_em": "2026-11-29T12:28:19.782395-03:00"
+      },
+      "concluido_em": "2026-11-29T12:28:19.795177-03:00"
     },
     {
       "id": "reel-20261129-1400-a6b5455ef7",
