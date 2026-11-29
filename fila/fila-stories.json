@@ -3099,7 +3099,7 @@
       "id": "story-20261129-67f1a72551",
       "data": "2026-11-29",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Habitos Atomicos 02 - O 1 por cento e as 37 vezes.mp4",
         "sha256": "67f1a725511f9cfe963e4e83aff9300c08a3decbb229d79df6869b937b180e7e",
@@ -3109,7 +3109,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-67f1a72551-Habitos-Atomicos-02---O-1-por-cento-e-as-37-vezes.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-67f1a72551-Habitos-Atomicos-02---O-1-por-cento-e-as-37-vezes.mp4",
@@ -3118,13 +3118,30 @@
             "duracao_segundos": 38.667
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18156896647534618",
+            "publish_iniciado_em": "2026-11-29T09:32:56-03:00",
+            "id": "18133290929488576",
+            "publicado_em": "2026-11-29T09:33:06-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1454830526238650",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-11-29T09:33:15-03:00",
+            "post_id_candidato": "1830690857966589",
+            "finish_em": "2026-11-29T09:33:19-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjE4MzA2OTA4NjQ2MzMyNTU=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1830690857966589",
+            "publicado_em": "2026-11-29T09:33:55-03:00"
+          },
+          "concluido_em": "2026-11-29T09:33:55-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-11-29T09:33:55-03:00"
     },
     {
       "id": "story-20261130-8dfce2a2ac",
