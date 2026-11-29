@@ -9097,7 +9097,7 @@
       "id": "reel-20261129-1700-74e8642297",
       "data": "2026-11-29",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "O Poder do Habito 07 - A mulher dos nove gatos.mp4",
         "sha256": "74e8642297b7fb1f5ee90f912fda5f2c19e2f6b53cdcc6391348b4d20187c29c"
@@ -9110,12 +9110,17 @@
       },
       "instagram": {
         "legenda": "Uma mulher tinha nove gatos em casa.\n\nO cheiro era tão forte que um pesquisador quase passou mal.\n\nEssa lição está no livro O Poder do Hábito.\n\nE as vendas dobraram em dois meses.\n\nVocê não repete um hábito pela rotina.\n\nRepete pela vontade do prêmio.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18137898919738304",
+        "publicado_em": "2026-11-29T17:23:20.044259-03:00"
       },
       "facebook": {
         "legenda": "Uma mulher tinha nove gatos em casa.\n\nO cheiro era tão forte que um pesquisador quase passou mal.\n\nEssa lição está no livro O Poder do Hábito.\n\nE as vendas dobraram em dois meses.\n\nVocê não repete um hábito pela rotina.\n\nRepete pela vontade do prêmio.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2198364770890900",
+        "publicado_em": "2026-11-29T17:23:30.592400-03:00"
+      },
+      "concluido_em": "2026-11-29T17:23:30.603134-03:00"
     },
     {
       "id": "reel-20261129-2000-942ff0b04d",
