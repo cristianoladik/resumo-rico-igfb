@@ -8977,7 +8977,7 @@
       "id": "reel-20261128-2000-e1e86dcdd1",
       "data": "2026-11-28",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Do Mil ao Milhao 07 - O essencial nem sempre e essencial.mp4",
         "sha256": "e1e86dcdd1857e6432261e29ece5454b6763209383a984d9bc2943fc46112f97"
@@ -8990,12 +8990,17 @@
       },
       "instagram": {
         "legenda": "O essencial nem sempre é essencial.\n\nA provocação é do livro Do Mil ao Milhão.\n\nA parcela do celular novo, o jantar fora, o aplicativo que você nem usa.\n\nSozinhos parecem nada.\n\nSomados no fim do mês, pesam de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18138922525656711",
+        "publicado_em": "2026-11-28T22:58:31.897757-03:00"
       },
       "facebook": {
         "legenda": "O essencial nem sempre é essencial.\n\nA provocação é do livro Do Mil ao Milhão.\n\nA parcela do celular novo, o jantar fora, o aplicativo que você nem usa.\n\nSozinhos parecem nada.\n\nSomados no fim do mês, pesam de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1708368861007208",
+        "publicado_em": "2026-11-28T22:58:41.589542-03:00"
+      },
+      "concluido_em": "2026-11-28T22:58:41.597435-03:00"
     },
     {
       "id": "reel-20261129-0800-4ee60bd447",
