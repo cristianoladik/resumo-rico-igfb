@@ -9067,7 +9067,7 @@
       "id": "reel-20261129-1400-a6b5455ef7",
       "data": "2026-11-29",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 07 - O motorista dos 53 centavos.mp4",
         "sha256": "a6b5455ef7613472269640cba67e1be3374d7b242dd725030f627edc9c270336"
@@ -9080,12 +9080,17 @@
       },
       "instagram": {
         "legenda": "Ele ganhava vinte dólares por semana e sobravam cinquenta e três centavos.\n\nEra motorista de um banqueiro.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nSão seiscentos reais por mês.\n\nSete mil e duzentos por ano.\n\nO livro manda separar uma parte fixa de tudo que entra.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18121825823102090",
+        "publicado_em": "2026-11-29T15:43:17.302930-03:00"
       },
       "facebook": {
         "legenda": "Ele ganhava vinte dólares por semana e sobravam cinquenta e três centavos.\n\nEra motorista de um banqueiro.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nSão seiscentos reais por mês.\n\nSete mil e duzentos por ano.\n\nO livro manda separar uma parte fixa de tudo que entra.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2441127706705718",
+        "publicado_em": "2026-11-29T15:43:27.723831-03:00"
+      },
+      "concluido_em": "2026-11-29T15:43:27.736176-03:00"
     },
     {
       "id": "reel-20261129-1700-74e8642297",
