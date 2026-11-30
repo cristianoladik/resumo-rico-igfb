@@ -9247,7 +9247,7 @@
       "id": "reel-20261130-1700-a30987094d",
       "data": "2026-11-30",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Antifragil 08 - O contrario de fragil.mp4",
         "sha256": "a30987094d8fc5d9b9ce8ac73fd63c6913cff4858fb9a490c14dfb56e15b25f9"
@@ -9260,12 +9260,17 @@
       },
       "instagram": {
         "legenda": "Se eu te perguntar o oposto de frágil, você vai dizer forte.\n\nErrado.\n\nEssa pergunta tá no livro Antifrágil, e no fim você vai saber em qual grupo tá o seu dinheiro.\n\nSe aguenta, mas não aprende nada, é robusto.\n\nSe sai do susto melhor do que entrou, é antifrágil.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18087172568370438",
+        "publicado_em": "2026-11-30T19:40:28.982230-03:00"
       },
       "facebook": {
         "legenda": "Se eu te perguntar o oposto de frágil, você vai dizer forte.\n\nErrado.\n\nEssa pergunta tá no livro Antifrágil, e no fim você vai saber em qual grupo tá o seu dinheiro.\n\nSe aguenta, mas não aprende nada, é robusto.\n\nSe sai do susto melhor do que entrou, é antifrágil.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1157810323332234",
+        "publicado_em": "2026-11-30T19:40:46.809407-03:00"
+      },
+      "concluido_em": "2026-11-30T19:40:46.818720-03:00"
     },
     {
       "id": "reel-20261130-2000-59792f39e6",
