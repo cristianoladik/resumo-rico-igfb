@@ -3148,7 +3148,7 @@
       "id": "story-20261130-8dfce2a2ac",
       "data": "2026-11-30",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m00 - Mente Milionaria 07 - Conta de padeiro.mp4",
         "sha256": "8dfce2a2ac6a9e79dfd405da561e363039cfe60eb54f9e26e18d594851503451",
@@ -3158,7 +3158,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-8dfce2a2ac-Tamanho-1m00---Mente-Milionaria-07---Conta-de-padeiro.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-8dfce2a2ac-Tamanho-1m00---Mente-Milionaria-07---Conta-de-padeiro.mp4",
@@ -3167,13 +3167,30 @@
             "duracao_segundos": 52.233
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18157087624534618",
+            "publish_iniciado_em": "2026-11-30T09:33:19-03:00",
+            "id": "18140572471647077",
+            "publicado_em": "2026-11-30T09:33:27-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1635768124222764",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-11-30T09:33:34-03:00",
+            "post_id_candidato": "1595821025925790",
+            "finish_em": "2026-11-30T09:33:39-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjE1OTU4MjEwMzI1OTI0NTY=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1595821025925790",
+            "publicado_em": "2026-11-30T09:34:46-03:00"
+          },
+          "concluido_em": "2026-11-30T09:34:46-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-11-30T09:34:46-03:00"
     },
     {
       "id": "story-20261201-b0a54d905e",
