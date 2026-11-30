@@ -9157,7 +9157,7 @@
       "id": "reel-20261130-0800-fe304d80c2",
       "data": "2026-11-30",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Poder do Habito 07 - O biscoito da tarde.mp4",
         "sha256": "fe304d80c2b9bec72983002fba27f07ad10f228c8c5d8dace8c506a06408e627"
@@ -9170,12 +9170,17 @@
       },
       "instagram": {
         "legenda": "Todo dia, às três e meia da tarde, um homem levantava pra comprar um biscoito.\n\nE foi engordando sem perceber.\n\nEssa lição está no livro O Poder do Hábito.\n\nSeguiu o plano, largou o biscoito e perdeu os quilos a mais.\n\nQuando uma vontade te vencer, testa trocas até descobrir o que ela quer de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18152611021572047",
+        "publicado_em": "2026-11-30T09:32:05.487619-03:00"
       },
       "facebook": {
         "legenda": "Todo dia, às três e meia da tarde, um homem levantava pra comprar um biscoito.\n\nE foi engordando sem perceber.\n\nEssa lição está no livro O Poder do Hábito.\n\nSeguiu o plano, largou o biscoito e perdeu os quilos a mais.\n\nQuando uma vontade te vencer, testa trocas até descobrir o que ela quer de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1157052323366947",
+        "publicado_em": "2026-11-30T09:32:22.254932-03:00"
+      },
+      "concluido_em": "2026-11-30T09:32:22.266865-03:00"
     },
     {
       "id": "reel-20261130-1100-ceadf5f1b4",
