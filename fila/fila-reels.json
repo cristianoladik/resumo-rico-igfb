@@ -9127,7 +9127,7 @@
       "id": "reel-20261129-2000-942ff0b04d",
       "data": "2026-11-29",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Os Codigos do Milhao 07 - O Gol verde sem ar.mp4",
         "sha256": "942ff0b04d05924e59768527ae80f2e12c692e18e8dd2677ebd686acf906d778"
@@ -9140,12 +9140,17 @@
       },
       "instagram": {
         "legenda": "O primeiro carro dele era um Gol verde, sem ar e sem direção hidráulica.\n\nE ele dizia que ar condicionado era coisa de gente fresca.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nSó então a diversão, curtir a vida sem culpa.\n\nEm qual das três você tá?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18103609070080533",
+        "publicado_em": "2026-11-29T21:51:05.768119-03:00"
       },
       "facebook": {
         "legenda": "O primeiro carro dele era um Gol verde, sem ar e sem direção hidráulica.\n\nE ele dizia que ar condicionado era coisa de gente fresca.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nSó então a diversão, curtir a vida sem culpa.\n\nEm qual das três você tá?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "3461237980849983",
+        "publicado_em": "2026-11-29T21:51:18.536562-03:00"
+      },
+      "concluido_em": "2026-11-29T21:51:18.549365-03:00"
     },
     {
       "id": "reel-20261130-0800-fe304d80c2",
