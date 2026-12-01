@@ -3197,7 +3197,7 @@
       "id": "story-20261201-b0a54d905e",
       "data": "2026-12-01",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Habitos Atomicos 03 - O ciclismo britanico.mp4",
         "sha256": "b0a54d905eb0c380aac8969f8554b321ab9f5bd9b9bd15fc2a5e23b1b28eb156",
@@ -3207,7 +3207,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-b0a54d905e-Habitos-Atomicos-03---O-ciclismo-britanico.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-b0a54d905e-Habitos-Atomicos-03---O-ciclismo-britanico.mp4",
@@ -3216,13 +3216,30 @@
             "duracao_segundos": 42.2
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18157294306534618",
+            "publish_iniciado_em": "2026-12-01T09:31:15-03:00",
+            "id": "18124533178952981",
+            "publicado_em": "2026-12-01T09:31:28-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1129785373149093",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-01T09:31:35-03:00",
+            "post_id_candidato": "2249744962647494",
+            "finish_em": "2026-12-01T09:31:40-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjIyNDk3NDQ5NjU5ODA4Mjc=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "2249744962647494",
+            "publicado_em": "2026-12-01T09:32:17-03:00"
+          },
+          "concluido_em": "2026-12-01T09:32:17-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-01T09:32:17-03:00"
     },
     {
       "id": "story-20261202-60e1de6a8b",
