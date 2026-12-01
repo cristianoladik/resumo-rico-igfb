@@ -9277,7 +9277,7 @@
       "id": "reel-20261130-2000-59792f39e6",
       "data": "2026-11-30",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Codigos do Milhao 08 - Brainstorm sem julgar.mp4",
         "sha256": "59792f39e64af70c44159a345682b5207f3cf7fd84d5050acb8cb337d2bc2f1d"
@@ -9290,12 +9290,17 @@
       },
       "instagram": {
         "legenda": "A melhor ideia da sua reunião pode estar escondida atrás de uma bem ruim.\n\nPor isso o livro Os Códigos do Milhão ensina um jeito certo de fazer brainstorm.\n\nSó depois, com a lista cheia, você escolhe as melhores.\n\nCrítica cedo demais mata ideia antes dela nascer.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18079403423766450",
+        "publicado_em": "2026-11-30T22:04:43.510354-03:00"
       },
       "facebook": {
         "legenda": "A melhor ideia da sua reunião pode estar escondida atrás de uma bem ruim.\n\nPor isso o livro Os Códigos do Milhão ensina um jeito certo de fazer brainstorm.\n\nSó depois, com a lista cheia, você escolhe as melhores.\n\nCrítica cedo demais mata ideia antes dela nascer.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2260239821199110",
+        "publicado_em": "2026-11-30T22:04:55.161480-03:00"
+      },
+      "concluido_em": "2026-11-30T22:04:55.174843-03:00"
     },
     {
       "id": "reel-20261201-0800-cf913acab2",
