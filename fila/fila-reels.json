@@ -9307,7 +9307,7 @@
       "id": "reel-20261201-0800-cf913acab2",
       "data": "2026-12-01",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Dezesseis Leis do Sucesso 08 - Quem comeca tudo nao termina.mp4",
         "sha256": "cf913acab261881e7b9bb26ad8c6b3275cda1a575fbd2402a346c274e8996723"
@@ -9320,12 +9320,17 @@
       },
       "instagram": {
         "legenda": "Começou o curso, a dieta, o negócio e o canal.\n\nTerminou quantos?\n\nSe a resposta incomodou, o livro As Dezesseis Leis do Sucesso tem um recado.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nPede pra escolher a prioridade da vez e colocar a força toda nela.\n\nQual é a sua prioridade dessa semana?\n\nUma só.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17957585955315598",
+        "publicado_em": "2026-12-01T08:14:15.429720-03:00"
       },
       "facebook": {
         "legenda": "Começou o curso, a dieta, o negócio e o canal.\n\nTerminou quantos?\n\nSe a resposta incomodou, o livro As Dezesseis Leis do Sucesso tem um recado.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nPede pra escolher a prioridade da vez e colocar a força toda nela.\n\nQual é a sua prioridade dessa semana?\n\nUma só.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2606759259800369",
+        "publicado_em": "2026-12-01T08:14:23.975853-03:00"
+      },
+      "concluido_em": "2026-12-01T08:14:23.989034-03:00"
     },
     {
       "id": "reel-20261201-1100-72cb14c724",
