@@ -3262,7 +3262,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-60e1de6a8b-Tamanho-1m00---Babilonia-06---Emprestar-pra-parente.mp4",
             "sha256": "60e1de6a8b628e7e9a191a48a6982db26a0d41851dd13f3854eb53c06d1bb135",
             "tamanho_bytes": 20579639,
-            "duracao_segundos": 56.033
+            "duracao_segundos": 56.033,
+            "removido_da_release_em": "2026-12-02T09:32:13.559436-03:00"
           },
           "instagram": {
             "status": "publicado",
