@@ -9607,7 +9607,7 @@
       "id": "reel-20261203-0800-7990acd387",
       "data": "2026-12-03",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Antifragil 09 - Uma fonte de renda so.mp4",
         "sha256": "7990acd3875aa91495a1b2390b4ddb64b430ecac61399b5af5344ec22ff7abe5"
@@ -9620,12 +9620,17 @@
       },
       "instagram": {
         "legenda": "Se o seu dinheiro vem de um lugar só, você tá mais frágil do que imagina.\n\nQuem diz isso é o livro Antifrágil.\n\nSe a resposta for nada, você achou o seu ponto frágil.\n\nNão precisa resolver hoje.\n\nMas agora você sabe onde olhar.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18389317996235684",
+        "publicado_em": "2026-12-03T08:24:44.083602-03:00"
       },
       "facebook": {
         "legenda": "Se o seu dinheiro vem de um lugar só, você tá mais frágil do que imagina.\n\nQuem diz isso é o livro Antifrágil.\n\nSe a resposta for nada, você achou o seu ponto frágil.\n\nNão precisa resolver hoje.\n\nMas agora você sabe onde olhar.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1481536033942948",
+        "publicado_em": "2026-12-03T08:24:54.664265-03:00"
+      },
+      "concluido_em": "2026-12-03T08:24:54.673750-03:00"
     },
     {
       "id": "reel-20261203-1100-70d0e6d213",
