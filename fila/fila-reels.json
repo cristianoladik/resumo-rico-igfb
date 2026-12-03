@@ -9637,7 +9637,7 @@
       "id": "reel-20261203-1100-70d0e6d213",
       "data": "2026-12-03",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Codigos do Milhao 09 - Os tres capitais.mp4",
         "sha256": "70d0e6d2134900b59f63b33ac635dea4d73504db1c7965855365f8cc04851c12"
@@ -9650,12 +9650,17 @@
       },
       "instagram": {
         "legenda": "Tem uma coisa que derruba mais empresa do que falta de dinheiro.\n\nIsso vem de Os Códigos do Milhão.\n\nQuando os três andam juntos, o negócio aguenta tempestade.\n\nNo seu trabalho, qual desses três anda mais fraco hoje?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18117838769464098",
+        "publicado_em": "2026-12-03T11:30:24.089886-03:00"
       },
       "facebook": {
         "legenda": "Tem uma coisa que derruba mais empresa do que falta de dinheiro.\n\nIsso vem de Os Códigos do Milhão.\n\nQuando os três andam juntos, o negócio aguenta tempestade.\n\nNo seu trabalho, qual desses três anda mais fraco hoje?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "4538877066362114",
+        "publicado_em": "2026-12-03T11:30:35.357721-03:00"
+      },
+      "concluido_em": "2026-12-03T11:30:35.367148-03:00"
     },
     {
       "id": "reel-20261203-1400-ba55311caa",
