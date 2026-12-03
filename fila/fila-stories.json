@@ -3311,7 +3311,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-039b634a3f-Habitos-Atomicos-04---O-aviao-de-3-graus-e-meio.mp4",
             "sha256": "039b634a3fa651897d7e8de56c65f143192f93d579192aeda1d95f4947cca74d",
             "tamanho_bytes": 10979433,
-            "duracao_segundos": 40.1
+            "duracao_segundos": 40.1,
+            "removido_da_release_em": "2026-12-03T09:32:06.586154-03:00"
           },
           "instagram": {
             "status": "publicado",
