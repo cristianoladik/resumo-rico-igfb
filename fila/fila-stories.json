@@ -3295,7 +3295,7 @@
       "id": "story-20261203-039b634a3f",
       "data": "2026-12-03",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Habitos Atomicos 04 - O aviao de 3 graus e meio.mp4",
         "sha256": "039b634a3fa651897d7e8de56c65f143192f93d579192aeda1d95f4947cca74d",
@@ -3305,7 +3305,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-039b634a3f-Habitos-Atomicos-04---O-aviao-de-3-graus-e-meio.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-039b634a3f-Habitos-Atomicos-04---O-aviao-de-3-graus-e-meio.mp4",
@@ -3314,13 +3314,30 @@
             "duracao_segundos": 40.1
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18157651723534618",
+            "publish_iniciado_em": "2026-12-03T09:31:02-03:00",
+            "id": "18122418509588506",
+            "publicado_em": "2026-12-03T09:31:11-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "927361577033572",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-03T09:31:21-03:00",
+            "post_id_candidato": "1851243215908637",
+            "finish_em": "2026-12-03T09:31:27-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjE4NTEyNDMyMjU5MDg2MzY=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1851243215908637",
+            "publicado_em": "2026-12-03T09:32:03-03:00"
+          },
+          "concluido_em": "2026-12-03T09:32:03-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-03T09:32:03-03:00"
     },
     {
       "id": "story-20261204-9f3a89c535",
