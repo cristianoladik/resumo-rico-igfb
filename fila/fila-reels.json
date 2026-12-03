@@ -9487,7 +9487,7 @@
       "id": "reel-20261202-1100-aa00d7b16b",
       "data": "2026-12-02",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Os Codigos do Milhao 08 - Pare de fazer orcamento.mp4",
         "sha256": "aa00d7b16be1b17341009d6727f5ccea34484662fbcd540e4406f2533b4fe412"
@@ -9500,18 +9500,23 @@
       },
       "instagram": {
         "legenda": "Tem hora de parar de anotar cada gasto.\n\nParece loucura, mas é um dos sete princípios de um livro.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE quem só consome passa de quatro a cinco horas por dia na internet.\n\nQuem fornece usa esse tempo pra gerar valor.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17960742624293566",
+        "publicado_em": "2026-12-03T04:01:40.643531-03:00"
       },
       "facebook": {
         "legenda": "Tem hora de parar de anotar cada gasto.\n\nParece loucura, mas é um dos sete princípios de um livro.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE quem só consome passa de quatro a cinco horas por dia na internet.\n\nQuem fornece usa esse tempo pra gerar valor.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1171948182240461",
+        "publicado_em": "2026-12-03T04:01:52.596936-03:00"
+      },
+      "concluido_em": "2026-12-03T04:01:52.608826-03:00"
     },
     {
       "id": "reel-20261202-1400-888b7a1e5f",
       "data": "2026-12-02",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Poder do Habito 08 - O rapaz que explodia.mp4",
         "sha256": "888b7a1e5fd41476890924b4dfc81a0ed8510e958b1049464bcb04ec1289e921"
@@ -9524,18 +9529,23 @@
       },
       "instagram": {
         "legenda": "Ele vivia perdendo emprego porque explodia quando um cliente gritava.\n\nAté entrar numa rede de cafeterias que ensina calma de propósito.\n\nEssa lição está no livro O Poder do Hábito.\n\nMoral: calma no dia difícil não é dom, é treino.\n\nServe pra reunião tensa, pra briga em casa, pra cliente chato.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18149498491587732",
+        "publicado_em": "2026-12-03T04:02:32.451457-03:00"
       },
       "facebook": {
         "legenda": "Ele vivia perdendo emprego porque explodia quando um cliente gritava.\n\nAté entrar numa rede de cafeterias que ensina calma de propósito.\n\nEssa lição está no livro O Poder do Hábito.\n\nMoral: calma no dia difícil não é dom, é treino.\n\nServe pra reunião tensa, pra briga em casa, pra cliente chato.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1938927497100192",
+        "publicado_em": "2026-12-03T04:02:42.556957-03:00"
+      },
+      "concluido_em": "2026-12-03T04:02:42.568740-03:00"
     },
     {
       "id": "reel-20261202-1700-47c6c50b5d",
       "data": "2026-12-02",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Quem Pensa Enriquece 08 - O motor impossivel.mp4",
         "sha256": "47c6c50b5dc141b2b57f49bf00607e2594e1ae2daa778f41fc9d37d6ea60ad58"
@@ -9548,18 +9558,23 @@
       },
       "instagram": {
         "legenda": "Ele ouviu é impossível, e respondeu: então façam.\n\nQuem conta essa é o livro Quem Pensa Enriquece.\n\nO impossível só era impossível pra quem já tinha parado de tentar.\n\nO livro chama isso de persistência.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18129645611317513",
+        "publicado_em": "2026-12-03T04:03:21.510448-03:00"
       },
       "facebook": {
         "legenda": "Ele ouviu é impossível, e respondeu: então façam.\n\nQuem conta essa é o livro Quem Pensa Enriquece.\n\nO impossível só era impossível pra quem já tinha parado de tentar.\n\nO livro chama isso de persistência.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1183818677923917",
+        "publicado_em": "2026-12-03T04:03:31.561508-03:00"
+      },
+      "concluido_em": "2026-12-03T04:03:31.573247-03:00"
     },
     {
       "id": "reel-20261202-2000-3a8cf8c955",
       "data": "2026-12-02",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Salomao 08 - O carro sem gasolina.mp4",
         "sha256": "3a8cf8c9552a58f3195fe5db80ed19b4130e6d247fa396b9c693c0e48375d522"
@@ -9572,12 +9587,17 @@
       },
       "instagram": {
         "legenda": "Motor potente, pé no fundo, e o carro não sai do lugar.\n\nO autor do livro Salomão, o Homem Mais Rico que Já Existiu, passou por isso de verdade.\n\nPergunte: se fosse com você, o que você faria agora?\n\nUma resposta dessas pode te poupar anos de tropeço.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18101379299668381",
+        "publicado_em": "2026-12-03T04:04:34.028262-03:00"
       },
       "facebook": {
         "legenda": "Motor potente, pé no fundo, e o carro não sai do lugar.\n\nO autor do livro Salomão, o Homem Mais Rico que Já Existiu, passou por isso de verdade.\n\nPergunte: se fosse com você, o que você faria agora?\n\nUma resposta dessas pode te poupar anos de tropeço.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1832181611009580",
+        "publicado_em": "2026-12-03T04:04:46.681365-03:00"
+      },
+      "concluido_em": "2026-12-03T04:04:46.693480-03:00"
     },
     {
       "id": "reel-20261203-0800-7990acd387",
