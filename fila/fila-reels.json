@@ -9757,7 +9757,7 @@
       "id": "reel-20261204-0800-a5e534c98f",
       "data": "2026-12-04",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 09 - O apartamento de 150 mil.mp4",
         "sha256": "a5e534c98fcb81cd61fdfdc558db1212da66e4ba96835709b114e7a71ddd8115"
@@ -9770,18 +9770,23 @@
       },
       "instagram": {
         "legenda": "Comprar um apartamento de cento e cinquenta mil reais em cinco anos.\n\nEsse é um exemplo do livro Me Poupe!, da Nathalia Arcuri.\n\nE número por mês dá pra planejar.\n\nO livro chama isso de ter um objetivo claro.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18136756948809028",
+        "publicado_em": "2026-12-04T11:42:29.303839-03:00"
       },
       "facebook": {
         "legenda": "Comprar um apartamento de cento e cinquenta mil reais em cinco anos.\n\nEsse é um exemplo do livro Me Poupe!, da Nathalia Arcuri.\n\nE número por mês dá pra planejar.\n\nO livro chama isso de ter um objetivo claro.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2167908417145777",
+        "publicado_em": "2026-12-04T11:42:40.955660-03:00"
+      },
+      "concluido_em": "2026-12-04T11:42:40.965926-03:00"
     },
     {
       "id": "reel-20261204-1100-a246eabf8a",
       "data": "2026-12-04",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 09 - A secretaria que se promoveu.mp4",
         "sha256": "a246eabf8a822467e53f71f84e16feb658d15cf0658eabc3e473133e89ba7bce"
@@ -9794,12 +9799,17 @@
       },
       "instagram": {
         "legenda": "Ela só datilografava o que o chefe ditava.\n\nAté uma frase mudar tudo.\n\nO seu único limite é o que você coloca na cabeça.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nCom o tempo, ganhava mais de quatro vezes o salário inicial.\n\nO maior inimigo da iniciativa, diz o livro, é adiar.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17938261071147601",
+        "publicado_em": "2026-12-04T11:43:23.939499-03:00"
       },
       "facebook": {
         "legenda": "Ela só datilografava o que o chefe ditava.\n\nAté uma frase mudar tudo.\n\nO seu único limite é o que você coloca na cabeça.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nCom o tempo, ganhava mais de quatro vezes o salário inicial.\n\nO maior inimigo da iniciativa, diz o livro, é adiar.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1821187419136685",
+        "publicado_em": "2026-12-04T11:43:36.263715-03:00"
+      },
+      "concluido_em": "2026-12-04T11:43:36.273807-03:00"
     },
     {
       "id": "reel-20261204-1400-240e821a66",
