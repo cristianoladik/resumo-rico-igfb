@@ -9877,7 +9877,7 @@
       "id": "reel-20261204-2000-24380d52b9",
       "data": "2026-12-04",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Poder do Habito 09 - A pasta de dente.mp4",
         "sha256": "24380d52b9d5779669940d42e953a0f0551357568577bebb6bdd35a1e1ae65da"
@@ -9890,12 +9890,17 @@
       },
       "instagram": {
         "legenda": "Tem gente que só sente a boca limpa quando a pasta arde um pouquinho.\n\nE isso foi planejado.\n\nEssa lição está no livro O Poder do Hábito.\n\nUns dez anos depois, esse número tinha passado de sessenta em cada cem.\n\nQuando você sente vontade de repetir algo, repara: qual sensação você tá correndo atrás?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18113971367636985",
+        "publicado_em": "2026-12-04T20:17:08.087414-03:00"
       },
       "facebook": {
         "legenda": "Tem gente que só sente a boca limpa quando a pasta arde um pouquinho.\n\nE isso foi planejado.\n\nEssa lição está no livro O Poder do Hábito.\n\nUns dez anos depois, esse número tinha passado de sessenta em cada cem.\n\nQuando você sente vontade de repetir algo, repara: qual sensação você tá correndo atrás?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "3037945346542533",
+        "publicado_em": "2026-12-04T20:17:24.536956-03:00"
+      },
+      "concluido_em": "2026-12-04T20:17:24.549695-03:00"
     },
     {
       "id": "reel-20261205-0800-1a1e81d1b5",
