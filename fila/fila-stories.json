@@ -3360,7 +3360,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-9f3a89c535-Tamanho-1m00---Pai-Rico-15---A-ordem-dos-impostos.mp4",
             "sha256": "9f3a89c5358e38d71ca540c3fc945fbcf6125ddd970ca9af3ca72dd52a2eeef0",
             "tamanho_bytes": 19847847,
-            "duracao_segundos": 56.067
+            "duracao_segundos": 56.067,
+            "removido_da_release_em": "2026-12-04T13:57:55.661176-03:00"
           },
           "instagram": {
             "status": "publicado",
