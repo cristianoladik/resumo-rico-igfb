@@ -3344,7 +3344,7 @@
       "id": "story-20261204-9f3a89c535",
       "data": "2026-12-04",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m00 - Pai Rico 15 - A ordem dos impostos.mp4",
         "sha256": "9f3a89c5358e38d71ca540c3fc945fbcf6125ddd970ca9af3ca72dd52a2eeef0",
@@ -3354,7 +3354,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-9f3a89c535-Tamanho-1m00---Pai-Rico-15---A-ordem-dos-impostos.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-9f3a89c535-Tamanho-1m00---Pai-Rico-15---A-ordem-dos-impostos.mp4",
@@ -3363,13 +3363,30 @@
             "duracao_segundos": 56.067
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18157890805534618",
+            "publish_iniciado_em": "2026-12-04T13:56:21-03:00",
+            "id": "18113722076189301",
+            "publicado_em": "2026-12-04T13:56:31-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1143201468329274",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-04T13:56:41-03:00",
+            "post_id_candidato": "1978569483123180",
+            "finish_em": "2026-12-04T13:56:46-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjE5Nzg1Njk0OTY0NTY1MTI=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1978569483123180",
+            "publicado_em": "2026-12-04T13:57:53-03:00"
+          },
+          "concluido_em": "2026-12-04T13:57:53-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-04T13:57:53-03:00"
     },
     {
       "id": "story-20261205-1951fa0bbf",
