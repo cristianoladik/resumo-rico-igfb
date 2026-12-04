@@ -9667,7 +9667,7 @@
       "id": "reel-20261203-1400-ba55311caa",
       "data": "2026-12-03",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Dezesseis Leis do Sucesso 09 - O ingrediente do sim.mp4",
         "sha256": "ba55311caa207b76d4939d21382d33031d07ae1fea02f3bb2175003adfa44d93"
@@ -9680,18 +9680,23 @@
       },
       "instagram": {
         "legenda": "Dois vendedores, o mesmo produto, o mesmo preço.\n\nUm vende.\n\nO outro não.\n\nO livro As Dezesseis Leis do Sucesso diz que a diferença, muitas vezes, está numa coisa só.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nDica minha: lembra todo dia do motivo que te fez começar.\n\nEntusiasmo não é gritar nem fingir alegria.\n\nÉ acreditar de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18122693989950840",
+        "publicado_em": "2026-12-04T04:22:09.907318-03:00"
       },
       "facebook": {
         "legenda": "Dois vendedores, o mesmo produto, o mesmo preço.\n\nUm vende.\n\nO outro não.\n\nO livro As Dezesseis Leis do Sucesso diz que a diferença, muitas vezes, está numa coisa só.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nDica minha: lembra todo dia do motivo que te fez começar.\n\nEntusiasmo não é gritar nem fingir alegria.\n\nÉ acreditar de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "28971951425839912",
+        "publicado_em": "2026-12-04T04:22:26.579718-03:00"
+      },
+      "concluido_em": "2026-12-04T04:22:26.592748-03:00"
     },
     {
       "id": "reel-20261203-1700-984cf1080d",
       "data": "2026-12-03",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Do Mil ao Milhao 09 - A reserva de 6 ou 12 meses.mp4",
         "sha256": "984cf1080dcb695bf4f2e7d29b947b56d2c966695ed6947e199d4b7d930f4bc7"
@@ -9704,18 +9709,23 @@
       },
       "instagram": {
         "legenda": "A sua reserva de emergência deveria durar seis ou doze meses?\n\nDepende, diz o livro Do Mil ao Milhão.\n\nPor isso rende pouco.\n\nE tá tudo bem, ela não existe pra render.\n\nNada de aplicação que sobe e desce, senão você resgata no prejuízo.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18081706976746376",
+        "publicado_em": "2026-12-04T04:23:06.430781-03:00"
       },
       "facebook": {
         "legenda": "A sua reserva de emergência deveria durar seis ou doze meses?\n\nDepende, diz o livro Do Mil ao Milhão.\n\nPor isso rende pouco.\n\nE tá tudo bem, ela não existe pra render.\n\nNada de aplicação que sobe e desce, senão você resgata no prejuízo.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2573099576532472",
+        "publicado_em": "2026-12-04T04:23:17.896442-03:00"
+      },
+      "concluido_em": "2026-12-04T04:23:17.908790-03:00"
     },
     {
       "id": "reel-20261203-2000-fb59a6876b",
       "data": "2026-12-03",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mais Esperto que o Diabo 09 - O habito ruim que roda sozinho.mp4",
         "sha256": "fb59a6876bf8aaf214743fbc84131e13a80940c86e5ef17c18535431adaaec35"
@@ -9728,12 +9738,17 @@
       },
       "instagram": {
         "legenda": "Tem um hábito seu que você nem escolhe mais.\n\nEle escolhe por você.\n\nO livro Mais Esperto que o Diabo tem um nome pra isso: ritmo hipnótico.\n\nNo começo parece esforço.\n\nDepois vira ritmo.\n\nE aí trabalha por você.\n\nQual hábito seu está rodando sozinho agora?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17997028047078224",
+        "publicado_em": "2026-12-04T04:24:17.921906-03:00"
       },
       "facebook": {
         "legenda": "Tem um hábito seu que você nem escolhe mais.\n\nEle escolhe por você.\n\nO livro Mais Esperto que o Diabo tem um nome pra isso: ritmo hipnótico.\n\nNo começo parece esforço.\n\nDepois vira ritmo.\n\nE aí trabalha por você.\n\nQual hábito seu está rodando sozinho agora?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1165803705991443",
+        "publicado_em": "2026-12-04T04:24:32.987444-03:00"
+      },
+      "concluido_em": "2026-12-04T04:24:32.999833-03:00"
     },
     {
       "id": "reel-20261204-0800-a5e534c98f",
