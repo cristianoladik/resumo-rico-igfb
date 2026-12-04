@@ -9817,7 +9817,7 @@
       "id": "reel-20261204-1400-240e821a66",
       "data": "2026-12-04",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "O Poder do Habito 09 - O novo embrulhado no conhecido.mp4",
         "sha256": "240e821a6663257713c56f5bc998829b21bdbf6e2a083b5c7de2ed25310814cd"
@@ -9830,18 +9830,23 @@
       },
       "instagram": {
         "legenda": "As rádios não conseguiam emplacar uma música chamada Hey Ya.\n\nUns vinte e sete por cento dos ouvintes mudavam de estação.\n\nEssa lição está no livro O Poder do Hábito.\n\nA Target fez parecido: misturou cupom de bebê com anúncio de cortador de grama.\n\nO novo gruda quando chega embrulhado no que já é conhecido.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18119056277596613",
+        "publicado_em": "2026-12-04T17:19:45.160914-03:00"
       },
       "facebook": {
         "legenda": "As rádios não conseguiam emplacar uma música chamada Hey Ya.\n\nUns vinte e sete por cento dos ouvintes mudavam de estação.\n\nEssa lição está no livro O Poder do Hábito.\n\nA Target fez parecido: misturou cupom de bebê com anúncio de cortador de grama.\n\nO novo gruda quando chega embrulhado no que já é conhecido.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1527510999284002",
+        "publicado_em": "2026-12-04T17:19:54.636632-03:00"
+      },
+      "concluido_em": "2026-12-04T17:19:54.646402-03:00"
     },
     {
       "id": "reel-20261204-1700-04b8664c9d",
       "data": "2026-12-04",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Os Codigos do Milhao 09 - A super data.mp4",
         "sha256": "04b8664c9d9819bbd8612df64506310f45d1c566318c0567f145b3fa240ac285"
@@ -9854,12 +9859,17 @@
       },
       "instagram": {
         "legenda": "Dezessete de abril de dois mil e vinte e sete, às seis da tarde.\n\nÉ a data que o Pablo Marçal marcou pra parar de trabalhar pelo dinheiro.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE descanso toda semana, com férias todo ano.\n\nCada ano cumprido vale dez por cento do caminho.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18007821603013137",
+        "publicado_em": "2026-12-04T17:20:34.342109-03:00"
       },
       "facebook": {
         "legenda": "Dezessete de abril de dois mil e vinte e sete, às seis da tarde.\n\nÉ a data que o Pablo Marçal marcou pra parar de trabalhar pelo dinheiro.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE descanso toda semana, com férias todo ano.\n\nCada ano cumprido vale dez por cento do caminho.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2132407278149897",
+        "publicado_em": "2026-12-04T17:20:43.874610-03:00"
+      },
+      "concluido_em": "2026-12-04T17:20:43.884453-03:00"
     },
     {
       "id": "reel-20261204-2000-24380d52b9",
