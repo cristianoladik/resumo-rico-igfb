@@ -9997,7 +9997,7 @@
       "id": "reel-20261205-1700-806c4cf87b",
       "data": "2026-12-05",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Codigos do Milhao 10 - Os sete principios.mp4",
         "sha256": "806c4cf87b8161a90ecd43148dc141e688efe367c5476703ce1665ae439a15be"
@@ -10010,12 +10010,17 @@
       },
       "instagram": {
         "legenda": "Sete hábitos separam quem vive apertado de quem constrói patrimônio, segundo o livro Os Códigos do Milhão.\n\nFica até o sétimo, porque ele tem uma pegadinha.\n\nEscolhe um só pra começar esta semana.\n\nQual dos sete você acha que tá mais fraco na sua vida hoje?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18035726558685757",
+        "publicado_em": "2026-12-05T17:20:15.164157-03:00"
       },
       "facebook": {
         "legenda": "Sete hábitos separam quem vive apertado de quem constrói patrimônio, segundo o livro Os Códigos do Milhão.\n\nFica até o sétimo, porque ele tem uma pegadinha.\n\nEscolhe um só pra começar esta semana.\n\nQual dos sete você acha que tá mais fraco na sua vida hoje?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1867834364563003",
+        "publicado_em": "2026-12-05T17:20:27.716115-03:00"
+      },
+      "concluido_em": "2026-12-05T17:20:27.728288-03:00"
     },
     {
       "id": "reel-20261205-2000-8bc02c0e4e",
