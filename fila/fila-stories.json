@@ -3409,7 +3409,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-1951fa0bbf-Tamanho-1m00---Mente-Milionaria-19---Dinheiro-que-trabalha.mp4",
             "sha256": "1951fa0bbf759ada15eaec768a11a36d39d3404047ee1852d723f1ba10c3c650",
             "tamanho_bytes": 23860593,
-            "duracao_segundos": 53.7
+            "duracao_segundos": 53.7,
+            "removido_da_release_em": "2026-12-05T09:33:06.160944-03:00"
           },
           "instagram": {
             "status": "publicado",
