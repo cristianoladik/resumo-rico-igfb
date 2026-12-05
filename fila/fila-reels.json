@@ -9907,7 +9907,7 @@
       "id": "reel-20261205-0800-1a1e81d1b5",
       "data": "2026-12-05",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Quem Pensa Enriquece 09 - A menina dos cinquenta centavos.mp4",
         "sha256": "1a1e81d1b5b4ca32c0371026ea1982b4a75fc8eab22dda0cee3e4c6711fcda58"
@@ -9920,12 +9920,17 @@
       },
       "instagram": {
         "legenda": "Uma menina pequena venceu um homem grande sem quase abrir a boca.\n\nEla aparece no livro Quem Pensa Enriquece.\n\nA menina não tinha força nem argumento.\n\nTinha certeza do que queria.\n\nQuantas vezes você aceitou o primeiro não?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18118887803040479",
+        "publicado_em": "2026-12-05T09:31:01.461479-03:00"
       },
       "facebook": {
         "legenda": "Uma menina pequena venceu um homem grande sem quase abrir a boca.\n\nEla aparece no livro Quem Pensa Enriquece.\n\nA menina não tinha força nem argumento.\n\nTinha certeza do que queria.\n\nQuantas vezes você aceitou o primeiro não?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1160149273095389",
+        "publicado_em": "2026-12-05T09:31:16.007856-03:00"
+      },
+      "concluido_em": "2026-12-05T09:31:16.015841-03:00"
     },
     {
       "id": "reel-20261205-1100-2e251705ed",
