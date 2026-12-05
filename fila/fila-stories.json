@@ -3393,7 +3393,7 @@
       "id": "story-20261205-1951fa0bbf",
       "data": "2026-12-05",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m00 - Mente Milionaria 19 - Dinheiro que trabalha.mp4",
         "sha256": "1951fa0bbf759ada15eaec768a11a36d39d3404047ee1852d723f1ba10c3c650",
@@ -3403,7 +3403,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-1951fa0bbf-Tamanho-1m00---Mente-Milionaria-19---Dinheiro-que-trabalha.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-1951fa0bbf-Tamanho-1m00---Mente-Milionaria-19---Dinheiro-que-trabalha.mp4",
@@ -3412,13 +3412,30 @@
             "duracao_segundos": 53.7
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18158033533534618",
+            "publish_iniciado_em": "2026-12-05T09:32:04-03:00",
+            "id": "18390253822229287",
+            "publicado_em": "2026-12-05T09:32:13-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1783936466032602",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-05T09:32:22-03:00",
+            "post_id_candidato": "2346539676199561",
+            "finish_em": "2026-12-05T09:32:27-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjIzNDY1Mzk2ODI4NjYyMjc=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "2346539676199561",
+            "publicado_em": "2026-12-05T09:33:03-03:00"
+          },
+          "concluido_em": "2026-12-05T09:33:03-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-05T09:33:03-03:00"
     },
     {
       "id": "story-20261206-59940df5f7",
