@@ -9937,7 +9937,7 @@
       "id": "reel-20261205-1100-2e251705ed",
       "data": "2026-12-05",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Salomao 09 - De onde vinha o ouro do rei.mp4",
         "sha256": "2e251705edccc7f52153ef011ac7275092b96fc98031db695c2cb41b78406dfd"
@@ -9950,12 +9950,17 @@
       },
       "instagram": {
         "legenda": "Até as taças de beber desse rei eram de ouro puro.\n\nO rei é Salomão, e o livro é Salomão, o Homem Mais Rico que Já Existiu.\n\nO ouro não caía do céu.\n\nVinha de caminho bem montado.\n\nRiqueza que dura vem de estrutura, não de golpe de sorte.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17974899600179941",
+        "publicado_em": "2026-12-05T12:31:18.911816-03:00"
       },
       "facebook": {
         "legenda": "Até as taças de beber desse rei eram de ouro puro.\n\nO rei é Salomão, e o livro é Salomão, o Homem Mais Rico que Já Existiu.\n\nO ouro não caía do céu.\n\nVinha de caminho bem montado.\n\nRiqueza que dura vem de estrutura, não de golpe de sorte.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2078676319474700",
+        "publicado_em": "2026-12-05T12:31:29.363202-03:00"
+      },
+      "concluido_em": "2026-12-05T12:31:29.375757-03:00"
     },
     {
       "id": "reel-20261205-1400-bd292d5fb7",
