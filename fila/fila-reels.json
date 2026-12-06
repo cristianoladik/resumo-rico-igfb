@@ -10057,7 +10057,7 @@
       "id": "reel-20261206-0800-6f0cbce7fd",
       "data": "2026-12-06",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Do Mil ao Milhao 10 - Quitar ou investir.mp4",
         "sha256": "6f0cbce7fd673ab4c058180264cac303906cea31776c8fb4997e136b2d6ad47e"
@@ -10070,12 +10070,17 @@
       },
       "instagram": {
         "legenda": "Sobrou dinheiro e você tem dívida.\n\nPaga ou investe?\n\nO livro Do Mil ao Milhão olha a conta e olha a cabeça.\n\nPor isso, pra ficar forte, quitar costuma vir primeiro.\n\nDívida paga e reserva pronta: aí sim é hora de investir.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18434127364154637",
+        "publicado_em": "2026-12-06T09:31:10.990179-03:00"
       },
       "facebook": {
         "legenda": "Sobrou dinheiro e você tem dívida.\n\nPaga ou investe?\n\nO livro Do Mil ao Milhão olha a conta e olha a cabeça.\n\nPor isso, pra ficar forte, quitar costuma vir primeiro.\n\nDívida paga e reserva pronta: aí sim é hora de investir.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2695727037538723",
+        "publicado_em": "2026-12-06T09:31:21.521418-03:00"
+      },
+      "concluido_em": "2026-12-06T09:31:21.531447-03:00"
     },
     {
       "id": "reel-20261206-1100-96db982ca7",
