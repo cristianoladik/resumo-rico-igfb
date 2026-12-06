@@ -10117,7 +10117,7 @@
       "id": "reel-20261206-1400-814128b1b6",
       "data": "2026-12-06",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 10 - Agradecer os tombos.mp4",
         "sha256": "814128b1b6f978c851d74a5c4e002925ee6541c17b60d69392435276391177f4"
@@ -10130,12 +10130,17 @@
       },
       "instagram": {
         "legenda": "Agradecer até pelo que deu errado?\n\nEsse é o último passo do livro Me Poupe!, da Nathalia Arcuri.\n\nE ela pede pra comemorar as pequenas vitórias.\n\nSão os degraus que preparam pra batalha maior.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18016079841005672",
+        "publicado_em": "2026-12-06T16:03:01.186665-03:00"
       },
       "facebook": {
         "legenda": "Agradecer até pelo que deu errado?\n\nEsse é o último passo do livro Me Poupe!, da Nathalia Arcuri.\n\nE ela pede pra comemorar as pequenas vitórias.\n\nSão os degraus que preparam pra batalha maior.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1839351257324480",
+        "publicado_em": "2026-12-06T16:03:13.010143-03:00"
+      },
+      "concluido_em": "2026-12-06T16:03:13.022680-03:00"
     },
     {
       "id": "reel-20261206-1700-a4f4ddf541",
