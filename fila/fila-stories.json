@@ -3442,7 +3442,7 @@
       "id": "story-20261206-59940df5f7",
       "data": "2026-12-06",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Habitos Atomicos 05 - O cubo de gelo.mp4",
         "sha256": "59940df5f7c5330709085153490ab7c1dd79b62256380bed19816d618d85c8ed",
@@ -3452,7 +3452,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-59940df5f7-Habitos-Atomicos-05---O-cubo-de-gelo.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-59940df5f7-Habitos-Atomicos-05---O-cubo-de-gelo.mp4",
@@ -3461,13 +3461,30 @@
             "duracao_segundos": 41.8
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18158220598534618",
+            "publish_iniciado_em": "2026-12-06T09:32:59-03:00",
+            "id": "18404484880204930",
+            "publicado_em": "2026-12-06T09:33:19-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2135680137061481",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-06T09:33:33-03:00",
+            "post_id_candidato": "1199774242571922",
+            "finish_em": "2026-12-06T09:33:38-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjExOTk3NzQyNDU5MDUyNTU=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1199774242571922",
+            "publicado_em": "2026-12-06T09:34:15-03:00"
+          },
+          "concluido_em": "2026-12-06T09:34:15-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-06T09:34:15-03:00"
     },
     {
       "id": "story-20261207-d14f977d76",
