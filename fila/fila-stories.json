@@ -3458,7 +3458,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-59940df5f7-Habitos-Atomicos-05---O-cubo-de-gelo.mp4",
             "sha256": "59940df5f7c5330709085153490ab7c1dd79b62256380bed19816d618d85c8ed",
             "tamanho_bytes": 14085895,
-            "duracao_segundos": 41.8
+            "duracao_segundos": 41.8,
+            "removido_da_release_em": "2026-12-06T09:34:18.193944-03:00"
           },
           "instagram": {
             "status": "publicado",
