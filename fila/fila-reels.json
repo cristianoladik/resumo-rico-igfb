@@ -10027,7 +10027,7 @@
       "id": "reel-20261205-2000-8bc02c0e4e",
       "data": "2026-12-05",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Dezesseis Leis do Sucesso 10 - Aprendeu antes de saber ler.mp4",
         "sha256": "8bc02c0e4eb4b876edfef45f2f8e4993ab98e510b7ebc313d1c19a4aaa244324"
@@ -10040,12 +10040,17 @@
       },
       "instagram": {
         "legenda": "A lei que fecha esse livro você aprendeu antes de saber ler.\n\nE mesmo assim quase ninguém aplica nos negócios.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nDe que adianta propósito, foco e entusiasmo, se ninguém confia em você?\n\nCumprir a palavra quando ninguém está vendo é o teste de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18408014392204641",
+        "publicado_em": "2026-12-05T23:42:31.781351-03:00"
       },
       "facebook": {
         "legenda": "A lei que fecha esse livro você aprendeu antes de saber ler.\n\nE mesmo assim quase ninguém aplica nos negócios.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nDe que adianta propósito, foco e entusiasmo, se ninguém confia em você?\n\nCumprir a palavra quando ninguém está vendo é o teste de verdade.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "989220767261278",
+        "publicado_em": "2026-12-05T23:42:41.381511-03:00"
+      },
+      "concluido_em": "2026-12-05T23:42:41.392425-03:00"
     },
     {
       "id": "reel-20261206-0800-6f0cbce7fd",
