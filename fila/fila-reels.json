@@ -10147,7 +10147,7 @@
       "id": "reel-20261206-1700-a4f4ddf541",
       "data": "2026-12-06",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 10 - A ponte de Lumberport.mp4",
         "sha256": "a4f4ddf541cc26167a4682e48cb42a8a11671ed3506773a397397c4eca8fd9bb"
@@ -10160,12 +10160,17 @@
       },
       "instagram": {
         "legenda": "Uma cidade tentava fazer o bonde chegar havia dez anos.\n\nFaltava uma ponte de cem mil dólares.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nCada parte pagaria um terço.\n\nEm três semanas, o contrato tava assinado.\n\nMeses depois, o bonde chegava.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17920465476545770",
+        "publicado_em": "2026-12-06T17:20:26.387948-03:00"
       },
       "facebook": {
         "legenda": "Uma cidade tentava fazer o bonde chegar havia dez anos.\n\nFaltava uma ponte de cem mil dólares.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nCada parte pagaria um terço.\n\nEm três semanas, o contrato tava assinado.\n\nMeses depois, o bonde chegava.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1531568672268319",
+        "publicado_em": "2026-12-06T17:20:37.001091-03:00"
+      },
+      "concluido_em": "2026-12-06T17:20:37.011451-03:00"
     },
     {
       "id": "reel-20261206-2000-b4f2cd71d6",
