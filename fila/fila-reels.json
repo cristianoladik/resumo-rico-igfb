@@ -10177,7 +10177,7 @@
       "id": "reel-20261206-2000-b4f2cd71d6",
       "data": "2026-12-06",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "O Poder do Habito 10 - Mudou so a reacao do time.mp4",
         "sha256": "b4f2cd71d6c370c00ab954c2b35ad0c6babe10fd378e2a35755bfdee1808c0ab"
@@ -10190,12 +10190,17 @@
       },
       "instagram": {
         "legenda": "Tony Dungy assumiu um dos piores times do futebol americano, o Tampa Bay Buccaneers.\n\nE não mudou as jogadas.\n\nMudou a reação dos jogadores.\n\nEssa lição está no livro O Poder do Hábito.\n\nE aquele time, que só perdia, começou a ganhar.\n\nMantém a deixa.\n\nMantém a recompensa.\n\nTroca só a rotina.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18001355691024866",
+        "publicado_em": "2026-12-06T22:08:46.784183-03:00"
       },
       "facebook": {
         "legenda": "Tony Dungy assumiu um dos piores times do futebol americano, o Tampa Bay Buccaneers.\n\nE não mudou as jogadas.\n\nMudou a reação dos jogadores.\n\nEssa lição está no livro O Poder do Hábito.\n\nE aquele time, que só perdia, começou a ganhar.\n\nMantém a deixa.\n\nMantém a recompensa.\n\nTroca só a rotina.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1717359929950891",
+        "publicado_em": "2026-12-06T22:08:57.667859-03:00"
+      },
+      "concluido_em": "2026-12-06T22:08:57.680408-03:00"
     },
     {
       "id": "reel-20261207-0800-0f1c85b5ed",
