@@ -10207,7 +10207,7 @@
       "id": "reel-20261207-0800-0f1c85b5ed",
       "data": "2026-12-07",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Poder do Habito 10 - A fabrica que so falava de seguranca.mp4",
         "sha256": "0f1c85b5ed267ad67570db0508632069534dae0b4ca445beee46268cc1d5de98"
@@ -10220,12 +10220,17 @@
       },
       "instagram": {
         "legenda": "Investidores esperavam ouvir falar de lucro, e o novo chefe só falou de acidente de trabalho.\n\nQuem conta esse caso é o livro O Poder do Hábito.\n\nTudo começou com uma conversa sobre capacete e acidente.\n\nNa sua vida, qual hábito puxaria os outros se você mudasse só ele?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18136587046813597",
+        "publicado_em": "2026-12-07T09:31:57.580464-03:00"
       },
       "facebook": {
         "legenda": "Investidores esperavam ouvir falar de lucro, e o novo chefe só falou de acidente de trabalho.\n\nQuem conta esse caso é o livro O Poder do Hábito.\n\nTudo começou com uma conversa sobre capacete e acidente.\n\nNa sua vida, qual hábito puxaria os outros se você mudasse só ele?\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "959378957112305",
+        "publicado_em": "2026-12-07T09:32:11.193366-03:00"
+      },
+      "concluido_em": "2026-12-07T09:32:11.203961-03:00"
     },
     {
       "id": "reel-20261207-1100-5158a79f4c",
