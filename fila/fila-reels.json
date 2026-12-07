@@ -10237,7 +10237,7 @@
       "id": "reel-20261207-1100-5158a79f4c",
       "data": "2026-12-07",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Quem Pensa Enriquece 10 - O sermao de um milhao.mp4",
         "sha256": "5158a79f4c82f0fac7b9e6e53d66cc0b0985c597a629b3c8674a6671052d5859"
@@ -10250,18 +10250,23 @@
       },
       "instagram": {
         "legenda": "Um pastor pediu um milhão de dólares num domingo.\n\nE conseguiu.\n\nQuem registrou essa história foi o livro Quem Pensa Enriquece.\n\nPro livro, gente que chega longe toma a decisão depressa e demora muito pra voltar atrás.\n\nQuem vive adiando pode ficar anos parado no mesmo lugar.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18122613904786031",
+        "publicado_em": "2026-12-07T16:05:51.328119-03:00"
       },
       "facebook": {
         "legenda": "Um pastor pediu um milhão de dólares num domingo.\n\nE conseguiu.\n\nQuem registrou essa história foi o livro Quem Pensa Enriquece.\n\nPro livro, gente que chega longe toma a decisão depressa e demora muito pra voltar atrás.\n\nQuem vive adiando pode ficar anos parado no mesmo lugar.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2096167707703318",
+        "publicado_em": "2026-12-07T16:06:10.086126-03:00"
+      },
+      "concluido_em": "2026-12-07T16:06:10.094722-03:00"
     },
     {
       "id": "reel-20261207-1400-b51a63a659",
       "data": "2026-12-07",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Salomao 10 - O milk-shake e o restaurante.mp4",
         "sha256": "b51a63a6592b94f2a67a5664ec507425a156a035238f9e66502744db8b5d36e7"
@@ -10274,12 +10279,17 @@
       },
       "instagram": {
         "legenda": "Um homem que vendia máquinas de milk-shake entrou num restaurante pequeno e viu o que ninguém via.\n\nEssa história tá no livro Salomão, o Homem Mais Rico que Já Existiu.\n\nNão é ter mais dinheiro que os outros.\n\nÉ enxergar mais longe que eles. Às vezes a oportunidade tá parada na sua frente, esperando alguém com visão.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18124431760993818",
+        "publicado_em": "2026-12-07T16:07:32.115400-03:00"
       },
       "facebook": {
         "legenda": "Um homem que vendia máquinas de milk-shake entrou num restaurante pequeno e viu o que ninguém via.\n\nEssa história tá no livro Salomão, o Homem Mais Rico que Já Existiu.\n\nNão é ter mais dinheiro que os outros.\n\nÉ enxergar mais longe que eles. Às vezes a oportunidade tá parada na sua frente, esperando alguém com visão.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1854025002390859",
+        "publicado_em": "2026-12-07T16:07:43.783651-03:00"
+      },
+      "concluido_em": "2026-12-07T16:07:43.792004-03:00"
     },
     {
       "id": "reel-20261207-1700-880faeecc9",
