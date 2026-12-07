@@ -3507,7 +3507,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-d14f977d76-Tamanho-1m00---Mente-Milionaria-03---A-raiz-e-o-fruto.mp4",
             "sha256": "d14f977d763e8e18b37161c8d527ae1eff4844f6ae9efa1266cc48c3499723b1",
             "tamanho_bytes": 16855677,
-            "duracao_segundos": 56.133
+            "duracao_segundos": 56.133,
+            "removido_da_release_em": "2026-12-07T09:34:08.542084-03:00"
           },
           "instagram": {
             "status": "publicado",
