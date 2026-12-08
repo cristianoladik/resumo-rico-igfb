@@ -10357,7 +10357,7 @@
       "id": "reel-20261208-0800-b008d06ec7",
       "data": "2026-12-08",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 11 - O balconista de 20 dolares.mp4",
         "sha256": "b008d06ec758db9c0b22efe3f1477a52ec3258d88c8ab39e7b0ffe81ec14714c"
@@ -10370,12 +10370,17 @@
       },
       "instagram": {
         "legenda": "Um balconista teve a ideia da vida dele numa fila, de bandeja na mão.\n\nO Clarence Saunders ganhava no máximo vinte dólares por semana.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nAté a lâmpada do Edison, diz o livro, juntou dois princípios já conhecidos.\n\nÉ a sexta lei do livro: explore a sua imaginação.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17947193952372254",
+        "publicado_em": "2026-12-08T09:33:16.147226-03:00"
       },
       "facebook": {
         "legenda": "Um balconista teve a ideia da vida dele numa fila, de bandeja na mão.\n\nO Clarence Saunders ganhava no máximo vinte dólares por semana.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nAté a lâmpada do Edison, diz o livro, juntou dois princípios já conhecidos.\n\nÉ a sexta lei do livro: explore a sua imaginação.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2389301325238989",
+        "publicado_em": "2026-12-08T09:33:27.720752-03:00"
+      },
+      "concluido_em": "2026-12-08T09:33:27.731023-03:00"
     },
     {
       "id": "reel-20261208-1100-b9fe716799",
