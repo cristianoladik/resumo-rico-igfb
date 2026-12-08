@@ -10387,7 +10387,7 @@
       "id": "reel-20261208-1100-b9fe716799",
       "data": "2026-12-08",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "O Poder do Habito 11 - Demitido antes do titulo.mp4",
         "sha256": "b9fe7167994376fa1005e9792d643816025f52616dce65d2bce7976ae6244b8a"
@@ -10400,18 +10400,23 @@
       },
       "instagram": {
         "legenda": "O técnico Tony Dungy foi demitido.\n\nO time dele ganhava, mas travava nos jogos decisivos.\n\nEssa lição está no livro O Poder do Hábito.\n\nEm dois mil e sete, os Colts venceram o Super Bowl.\n\nO que segura o hábito novo no aperto é acreditar que dá.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17982993681150919",
+        "publicado_em": "2026-12-08T15:09:55.311728-03:00"
       },
       "facebook": {
         "legenda": "O técnico Tony Dungy foi demitido.\n\nO time dele ganhava, mas travava nos jogos decisivos.\n\nEssa lição está no livro O Poder do Hábito.\n\nEm dois mil e sete, os Colts venceram o Super Bowl.\n\nO que segura o hábito novo no aperto é acreditar que dá.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1780429859686535",
+        "publicado_em": "2026-12-08T15:10:08.644547-03:00"
+      },
+      "concluido_em": "2026-12-08T15:10:08.652544-03:00"
     },
     {
       "id": "reel-20261208-1400-23f621490f",
       "data": "2026-12-08",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Os Codigos do Milhao 11 - A Land Rover pelo mesmo preco.mp4",
         "sha256": "23f621490f95e735d6ac7c9f29df6ea48f1dd6c4881402e36f0bb9b69ca9914a"
@@ -10424,12 +10429,17 @@
       },
       "instagram": {
         "legenda": "Ele vendeu uma Land Rover pelo mesmo preço que pagou.\n\nDepois de um ano inteiro de uso.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE a internet da empresa caiu de mil reais por mês pra cento e cinquenta e nove.\n\nA regra: o seu dinheiro vale mais na sua mão do que na mão dos outros.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17882126460634048",
+        "publicado_em": "2026-12-08T15:11:20.557617-03:00"
       },
       "facebook": {
         "legenda": "Ele vendeu uma Land Rover pelo mesmo preço que pagou.\n\nDepois de um ano inteiro de uso.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE a internet da empresa caiu de mil reais por mês pra cento e cinquenta e nove.\n\nA regra: o seu dinheiro vale mais na sua mão do que na mão dos outros.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2321776255279348",
+        "publicado_em": "2026-12-08T15:11:31.222954-03:00"
+      },
+      "concluido_em": "2026-12-08T15:11:31.230672-03:00"
     },
     {
       "id": "reel-20261208-1700-ad5657acbc",
