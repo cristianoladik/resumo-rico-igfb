@@ -10447,7 +10447,7 @@
       "id": "reel-20261208-1700-ad5657acbc",
       "data": "2026-12-08",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Do Mil ao Milhao 12 - Duzentos meses.mp4",
         "sha256": "ad5657acbc561b7a1e38605ce8ac2aca76fb8b48d0e8c8ae6e43ff7f04a0a657"
@@ -10460,12 +10460,17 @@
       },
       "instagram": {
         "legenda": "Mil reais pra começar e quinhentos por mês.\n\nEssa simulação tá no livro Do Mil ao Milhão.\n\nE desconta a inflação de um jeito simples demais.\n\nO que importa é o juro real, o que sobra depois da inflação.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18021631382958271",
+        "publicado_em": "2026-12-08T17:48:45.138523-03:00"
       },
       "facebook": {
         "legenda": "Mil reais pra começar e quinhentos por mês.\n\nEssa simulação tá no livro Do Mil ao Milhão.\n\nE desconta a inflação de um jeito simples demais.\n\nO que importa é o juro real, o que sobra depois da inflação.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1576270114523998",
+        "publicado_em": "2026-12-08T17:48:56.203618-03:00"
+      },
+      "concluido_em": "2026-12-08T17:48:56.215931-03:00"
     },
     {
       "id": "reel-20261208-2000-25eb188b4c",
