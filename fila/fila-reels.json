@@ -10477,7 +10477,7 @@
       "id": "reel-20261208-2000-25eb188b4c",
       "data": "2026-12-08",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 12 - Os domingos na TV.mp4",
         "sha256": "25eb188b4cfd88905cc2baf0e05877e2da3f05cddb3e9225014f926e0657209e"
@@ -10490,12 +10490,17 @@
       },
       "instagram": {
         "legenda": "Ela perguntou qual era a chance de virar apresentadora de TV.\n\nOuviu que era pequena.\n\nEntão se ofereceu pra trabalhar aos domingos, quando pouca gente queria.\n\nEssa lição está no livro Me Poupe!\n\nA pergunta dela é: o que você faria mesmo sem ganhar nada?\n\nCom o tempo, o salário dela chegou a treze mil por mês.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18184406290438887",
+        "publicado_em": "2026-12-08T20:07:35.135416-03:00"
       },
       "facebook": {
         "legenda": "Ela perguntou qual era a chance de virar apresentadora de TV.\n\nOuviu que era pequena.\n\nEntão se ofereceu pra trabalhar aos domingos, quando pouca gente queria.\n\nEssa lição está no livro Me Poupe!\n\nA pergunta dela é: o que você faria mesmo sem ganhar nada?\n\nCom o tempo, o salário dela chegou a treze mil por mês.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1408997562307143",
+        "publicado_em": "2026-12-08T20:07:49.915202-03:00"
+      },
+      "concluido_em": "2026-12-08T20:07:49.930626-03:00"
     },
     {
       "id": "reel-20261209-0800-8f6ce0d0b8",
