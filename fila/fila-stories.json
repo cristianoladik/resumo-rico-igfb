@@ -3556,7 +3556,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-393af7ccac-Habitos-Atomicos-06---Sistemas-x-metas.mp4",
             "sha256": "393af7ccacb61943f4a1ccfd13fd1d99d215a2ef07447dfa07a98ede158fb6e6",
             "tamanho_bytes": 14399585,
-            "duracao_segundos": 39.067
+            "duracao_segundos": 39.067,
+            "removido_da_release_em": "2026-12-08T09:31:54.304804-03:00"
           },
           "instagram": {
             "status": "publicado",
