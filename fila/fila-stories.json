@@ -3540,7 +3540,7 @@
       "id": "story-20261208-393af7ccac",
       "data": "2026-12-08",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Habitos Atomicos 06 - Sistemas x metas.mp4",
         "sha256": "393af7ccacb61943f4a1ccfd13fd1d99d215a2ef07447dfa07a98ede158fb6e6",
@@ -3550,7 +3550,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-393af7ccac-Habitos-Atomicos-06---Sistemas-x-metas.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-393af7ccac-Habitos-Atomicos-06---Sistemas-x-metas.mp4",
@@ -3559,13 +3559,30 @@
             "duracao_segundos": 39.067
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18158598523534618",
+            "publish_iniciado_em": "2026-12-08T09:30:52-03:00",
+            "id": "18136737478809699",
+            "publicado_em": "2026-12-08T09:31:00-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2165963750955960",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-08T09:31:09-03:00",
+            "post_id_candidato": "1051263144670511",
+            "finish_em": "2026-12-08T09:31:14-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjEwNTEyNjMxNTEzMzcxNzc=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1051263144670511",
+            "publicado_em": "2026-12-08T09:31:51-03:00"
+          },
+          "concluido_em": "2026-12-08T09:31:51-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-08T09:31:51-03:00"
     },
     {
       "id": "story-20261209-85a9ee2676",
