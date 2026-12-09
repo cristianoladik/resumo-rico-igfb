@@ -10507,7 +10507,7 @@
       "id": "reel-20261209-0800-8f6ce0d0b8",
       "data": "2026-12-09",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 12 - O esquimo chamado de mentiroso.mp4",
         "sha256": "8f6ce0d0b8e092f0afca6a91c1ed0417e8e9e136a3aede6986a178921609e1b5"
@@ -10520,12 +10520,17 @@
       },
       "instagram": {
         "legenda": "Ele contou a verdade e morreu com um apelido que queria dizer o mentiroso.\n\nEra um esquimó da Groenlândia, levado numa expedição.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nO livro diz que a gente tem mania de rejeitar uma ideia só porque ela é nova.\n\nTolerância é ouvir antes de fechar a porta, pra ideia nova e pra pessoa diferente.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17954425653128046",
+        "publicado_em": "2026-12-09T09:31:01.600701-03:00"
       },
       "facebook": {
         "legenda": "Ele contou a verdade e morreu com um apelido que queria dizer o mentiroso.\n\nEra um esquimó da Groenlândia, levado numa expedição.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nO livro diz que a gente tem mania de rejeitar uma ideia só porque ela é nova.\n\nTolerância é ouvir antes de fechar a porta, pra ideia nova e pra pessoa diferente.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1506624848313650",
+        "publicado_em": "2026-12-09T09:31:16.135534-03:00"
+      },
+      "concluido_em": "2026-12-09T09:31:16.145438-03:00"
     },
     {
       "id": "reel-20261209-1100-b694321343",
