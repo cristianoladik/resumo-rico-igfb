@@ -3605,7 +3605,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-85a9ee2676-Tamanho-1m00---Babilonia-04---Voce-paga-todo-mundo.mp4",
             "sha256": "85a9ee26760d354a5079b0b24916111c87b3645a863897bfc7f38c1837cda9a4",
             "tamanho_bytes": 17674101,
-            "duracao_segundos": 54.267
+            "duracao_segundos": 54.267,
+            "removido_da_release_em": "2026-12-09T09:33:15.635777-03:00"
           },
           "instagram": {
             "status": "publicado",
