@@ -3589,7 +3589,7 @@
       "id": "story-20261209-85a9ee2676",
       "data": "2026-12-09",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m00 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "85a9ee26760d354a5079b0b24916111c87b3645a863897bfc7f38c1837cda9a4",
@@ -3599,7 +3599,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-85a9ee2676-Tamanho-1m00---Babilonia-04---Voce-paga-todo-mundo.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-85a9ee2676-Tamanho-1m00---Babilonia-04---Voce-paga-todo-mundo.mp4",
@@ -3608,13 +3608,30 @@
             "duracao_segundos": 54.267
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18158788456534618",
+            "publish_iniciado_em": "2026-12-09T09:32:15-03:00",
+            "id": "18121227767012320",
+            "publicado_em": "2026-12-09T09:32:23-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1173439828434081",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-09T09:32:31-03:00",
+            "post_id_candidato": "2252714132324354",
+            "finish_em": "2026-12-09T09:32:36-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjIyNTI3MTQxMzg5OTEwMjA=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "2252714132324354",
+            "publicado_em": "2026-12-09T09:33:12-03:00"
+          },
+          "concluido_em": "2026-12-09T09:33:12-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-09T09:33:12-03:00"
     },
     {
       "id": "story-20261210-0c78a7917a",
