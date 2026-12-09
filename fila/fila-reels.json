@@ -10537,7 +10537,7 @@
       "id": "reel-20261209-1100-b694321343",
       "data": "2026-12-09",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "O Poder do Habito 12 - O biscoito das tres e meia.mp4",
         "sha256": "b694321343d2b1adbe6000fd152f362366cbb2f399033a25e748e80256248c0a"
@@ -10550,18 +10550,23 @@
       },
       "instagram": {
         "legenda": "Toda tarde, o autor de O Poder do Hábito comprava um biscoito no trabalho.\n\nEngordou quase quatro quilos.\n\nO plano: às três e meia, conversar uns dez minutos com um colega.\n\nExemplo nosso: um lanche de doze reais, cinco dias por semana, vira dois mil oitocentos e oitenta reais no ano.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17894185884688555",
+        "publicado_em": "2026-12-09T16:00:10.562426-03:00"
       },
       "facebook": {
         "legenda": "Toda tarde, o autor de O Poder do Hábito comprava um biscoito no trabalho.\n\nEngordou quase quatro quilos.\n\nO plano: às três e meia, conversar uns dez minutos com um colega.\n\nExemplo nosso: um lanche de doze reais, cinco dias por semana, vira dois mil oitocentos e oitenta reais no ano.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2390810045008073",
+        "publicado_em": "2026-12-09T16:00:22.953278-03:00"
+      },
+      "concluido_em": "2026-12-09T16:00:22.966390-03:00"
     },
     {
       "id": "reel-20261209-1400-0bdefeb28f",
       "data": "2026-12-09",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Os Codigos do Milhao 12 - A prateleira de madeira.mp4",
         "sha256": "0bdefeb28fc6662f5beb56ac10276485c57b19adf77337f8296b8ac6561e7726"
@@ -10574,12 +10579,17 @@
       },
       "instagram": {
         "legenda": "Orçaram quatro mil reais só de ferro pra um andar no estoque.\n\nEle fez o projeto em madeira, pra aguentar duas toneladas de jeans.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE ele diz que se pagou no primeiro mês, só com essa economia.\n\nPro livro, o dinheiro se ganha na compra, não na venda.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18113100086248914",
+        "publicado_em": "2026-12-09T16:01:04.812549-03:00"
       },
       "facebook": {
         "legenda": "Orçaram quatro mil reais só de ferro pra um andar no estoque.\n\nEle fez o projeto em madeira, pra aguentar duas toneladas de jeans.\n\nEssa lição está no livro Os Códigos do Milhão.\n\nE ele diz que se pagou no primeiro mês, só com essa economia.\n\nPro livro, o dinheiro se ganha na compra, não na venda.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2303734983529027",
+        "publicado_em": "2026-12-09T16:01:15.160600-03:00"
+      },
+      "concluido_em": "2026-12-09T16:01:15.172570-03:00"
     },
     {
       "id": "reel-20261209-1700-54a57322a8",
