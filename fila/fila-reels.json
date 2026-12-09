@@ -10597,7 +10597,7 @@
       "id": "reel-20261209-1700-54a57322a8",
       "data": "2026-12-09",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Do Mil ao Milhao 13 - Um decimo por cento.mp4",
         "sha256": "54a57322a8cb5bef0c29c59118889d25245ae3e5e425d7ca090d9a9a64a7258c"
@@ -10610,12 +10610,17 @@
       },
       "instagram": {
         "legenda": "Um décimo por cento ao mês parece nada, né?\n\nO livro Do Mil ao Milhão mostra que não é bem assim.\n\nPor isso taxa alta come o seu futuro calado.\n\nAntes de escolher, olha cada custo, até o que parece pequeno.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17897917491618494",
+        "publicado_em": "2026-12-09T17:43:18.444631-03:00"
       },
       "facebook": {
         "legenda": "Um décimo por cento ao mês parece nada, né?\n\nO livro Do Mil ao Milhão mostra que não é bem assim.\n\nPor isso taxa alta come o seu futuro calado.\n\nAntes de escolher, olha cada custo, até o que parece pequeno.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2039001550819741",
+        "publicado_em": "2026-12-09T17:43:28.076080-03:00"
+      },
+      "concluido_em": "2026-12-09T17:43:28.089426-03:00"
     },
     {
       "id": "reel-20261209-2000-d2aaa424d4",
