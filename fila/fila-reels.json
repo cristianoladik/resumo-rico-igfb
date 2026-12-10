@@ -10627,7 +10627,7 @@
       "id": "reel-20261209-2000-d2aaa424d4",
       "data": "2026-12-09",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 13 - O fluxo da riqueza.mp4",
         "sha256": "d2aaa424d488d3b043435838c24b1c8c4e7b26ea2492e28dce976d73374431d1"
@@ -10640,12 +10640,17 @@
       },
       "instagram": {
         "legenda": "Existe uma escada que faz o salário subir.\n\nO livro Me Poupe! chama isso de fluxo da riqueza.\n\nE tem o outro lado: cada centavo é fruto do seu esforço.\n\nDesperdiçar é jogar fora o próprio trabalho.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18188867362425307",
+        "publicado_em": "2026-12-09T23:25:25.907202-03:00"
       },
       "facebook": {
         "legenda": "Existe uma escada que faz o salário subir.\n\nO livro Me Poupe! chama isso de fluxo da riqueza.\n\nE tem o outro lado: cada centavo é fruto do seu esforço.\n\nDesperdiçar é jogar fora o próprio trabalho.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1469108938088474",
+        "publicado_em": "2026-12-09T23:25:38.256893-03:00"
+      },
+      "concluido_em": "2026-12-09T23:25:38.266861-03:00"
     },
     {
       "id": "reel-20261210-0800-4f23abe1e7",
