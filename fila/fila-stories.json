@@ -3638,7 +3638,7 @@
       "id": "story-20261210-0c78a7917a",
       "data": "2026-12-10",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Habitos Atomicos 07 - Eu nao fumo.mp4",
         "sha256": "0c78a7917a4bc51e9ed7fcb2cfbac464e4c2d0d23f5699380a2ba5c6212e0ca2",
@@ -3648,7 +3648,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-0c78a7917a-Habitos-Atomicos-07---Eu-nao-fumo.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-0c78a7917a-Habitos-Atomicos-07---Eu-nao-fumo.mp4",
@@ -3657,13 +3657,30 @@
             "duracao_segundos": 44.333
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18158984005534618",
+            "publish_iniciado_em": "2026-12-10T09:32:13-03:00",
+            "id": "18030933533874310",
+            "publicado_em": "2026-12-10T09:32:21-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1155569024012248",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-10T09:32:27-03:00",
+            "post_id_candidato": "1202886572411542",
+            "finish_em": "2026-12-10T09:32:31-03:00",
+            "url": "https://facebook.com/stories/122093044977503582/UzpfSVNDOjEyMDI4ODY1NzkwNzgyMDg=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1202886572411542",
+            "publicado_em": "2026-12-10T09:33:07-03:00"
+          },
+          "concluido_em": "2026-12-10T09:33:07-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-10T09:33:07-03:00"
     },
     {
       "id": "story-20261211-12356a3ad6",
