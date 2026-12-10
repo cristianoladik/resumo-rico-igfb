@@ -10657,7 +10657,7 @@
       "id": "reel-20261210-0800-4f23abe1e7",
       "data": "2026-12-10",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 13 - A engraxada de um milhao.mp4",
         "sha256": "4f23abe1e7686d801000c3942394e389a6a49e845407e0c34bcd037c6a054af4"
@@ -10670,12 +10670,17 @@
       },
       "instagram": {
         "legenda": "Na reunião de vendas, o chefe subiu na mesa pra engraxar o sapato.\n\nEra o Hugh Chalmers, numa fábrica em crise.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nE a sala respondeu: nossa.\n\nCinco pedidos cada um em trinta dias.\n\nCumpriram, e virou a engraxada de um milhão.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17916134277574292",
+        "publicado_em": "2026-12-10T09:31:12.358071-03:00"
       },
       "facebook": {
         "legenda": "Na reunião de vendas, o chefe subiu na mesa pra engraxar o sapato.\n\nEra o Hugh Chalmers, numa fábrica em crise.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nE a sala respondeu: nossa.\n\nCinco pedidos cada um em trinta dias.\n\nCumpriram, e virou a engraxada de um milhão.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1434638695136327",
+        "publicado_em": "2026-12-10T09:31:26.449057-03:00"
+      },
+      "concluido_em": "2026-12-10T09:31:26.459302-03:00"
     },
     {
       "id": "reel-20261210-1100-2b8f3e0646",
