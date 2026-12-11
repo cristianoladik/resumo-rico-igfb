@@ -3703,7 +3703,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-12356a3ad6-Tamanho-1m00---Pai-Rico-09---A-casa-onde-voce-mora.mp4",
             "sha256": "12356a3ad6a627183b4e190da9d146b315104e2736ab645cbdb1a4abf443522f",
             "tamanho_bytes": 21230679,
-            "duracao_segundos": 56.267
+            "duracao_segundos": 56.267,
+            "removido_da_release_em": "2026-12-11T09:32:16.666443-03:00"
           },
           "instagram": {
             "status": "publicado",
