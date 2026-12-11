@@ -10897,7 +10897,7 @@
       "id": "reel-20261211-1700-50f3afee89",
       "data": "2026-12-11",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Do Mil ao Milhao 15 - O ano de 2002.mp4",
         "sha256": "50f3afee89077f87e18ba06d74c1de50afbabbb795249a51956b98789d6cb5e6"
@@ -10910,18 +10910,23 @@
       },
       "instagram": {
         "legenda": "Em dois mil e dois, era pessimismo pra todo lado na bolsa.\n\nEssa história tá no livro Do Mil ao Milhão.\n\nQuem ouviu o barulho vendeu com medo.\n\nQuem olhou os sinais viu tudo barato.\n\nSe todo mundo diz que é oportunidade, talvez já não seja.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18355528285252096",
+        "publicado_em": "2026-12-11T20:18:58.527835-03:00"
       },
       "facebook": {
         "legenda": "Em dois mil e dois, era pessimismo pra todo lado na bolsa.\n\nEssa história tá no livro Do Mil ao Milhão.\n\nQuem ouviu o barulho vendeu com medo.\n\nQuem olhou os sinais viu tudo barato.\n\nSe todo mundo diz que é oportunidade, talvez já não seja.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1899058584442854",
+        "publicado_em": "2026-12-11T20:19:10.911077-03:00"
+      },
+      "concluido_em": "2026-12-11T20:19:10.920765-03:00"
     },
     {
       "id": "reel-20261211-2000-80a54236dd",
       "data": "2026-12-11",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 15 - O Custo 100.mp4",
         "sha256": "80a54236dd9de1b2ebb67bf8a2395d0f2362ee03e35705aabec5f90163332a3f"
@@ -10934,12 +10939,17 @@
       },
       "instagram": {
         "legenda": "Quantas horas da sua vida custam cem reais?\n\nO livro Me Poupe! chama essa conta de Custo 100.\n\nVista assim, a compra muda de tamanho.\n\nPorque dinheiro não é papel.\n\nÉ o seu tempo.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17879062086593668",
+        "publicado_em": "2026-12-11T20:19:54.542977-03:00"
       },
       "facebook": {
         "legenda": "Quantas horas da sua vida custam cem reais?\n\nO livro Me Poupe! chama essa conta de Custo 100.\n\nVista assim, a compra muda de tamanho.\n\nPorque dinheiro não é papel.\n\nÉ o seu tempo.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2278865319715597",
+        "publicado_em": "2026-12-11T20:20:05.942017-03:00"
+      },
+      "concluido_em": "2026-12-11T20:20:05.951426-03:00"
     },
     {
       "id": "reel-20261212-0800-813d8983fc",
