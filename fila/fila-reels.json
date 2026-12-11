@@ -10777,7 +10777,7 @@
       "id": "reel-20261210-2000-677b60ec61",
       "data": "2026-12-10",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Me Poupe 14 - QUE ME PRE PO DE.mp4",
         "sha256": "677b60ec611c2fa7dc518e6915196a91716740809d9486ebc8080dd97dcb2df4"
@@ -10790,12 +10790,17 @@
       },
       "instagram": {
         "legenda": "Antes de comprar, fala essa palavra estranha: QUE-ME-PRE-PO-DE.\n\nEla vem do livro Me Poupe!, da Nathalia Arcuri.\n\nTem dívida esperando esse dinheiro?\n\nSe tropeçou em qualquer uma das cinco, a resposta é esperar e juntar antes.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18083137307769232",
+        "publicado_em": "2026-12-10T22:35:37.725421-03:00"
       },
       "facebook": {
         "legenda": "Antes de comprar, fala essa palavra estranha: QUE-ME-PRE-PO-DE.\n\nEla vem do livro Me Poupe!, da Nathalia Arcuri.\n\nTem dívida esperando esse dinheiro?\n\nSe tropeçou em qualquer uma das cinco, a resposta é esperar e juntar antes.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1681926093346644",
+        "publicado_em": "2026-12-10T22:35:46.555450-03:00"
+      },
+      "concluido_em": "2026-12-10T22:35:46.566353-03:00"
     },
     {
       "id": "reel-20261211-0800-3710035950",
