@@ -10807,7 +10807,7 @@
       "id": "reel-20261211-0800-3710035950",
       "data": "2026-12-11",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 14 - O rapaz que ficava ate tarde.mp4",
         "sha256": "371003595097e226fd79bfb8f4e793a43ea03d46c4ecc170ff307fd70219ab95"
@@ -10820,12 +10820,17 @@
       },
       "instagram": {
         "legenda": "Ninguém pediu pra ele ficar até tarde.\n\nE foi isso que fez ele subir.\n\nCarol Downes começou num cargo pequeno, com o fabricante de carros William Durant.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nO livro chama isso de lei do retorno crescente.\n\nQuem entrega mais recebe de volta com juros.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18000423750107805",
+        "publicado_em": "2026-12-11T09:33:07.792131-03:00"
       },
       "facebook": {
         "legenda": "Ninguém pediu pra ele ficar até tarde.\n\nE foi isso que fez ele subir.\n\nCarol Downes começou num cargo pequeno, com o fabricante de carros William Durant.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nO livro chama isso de lei do retorno crescente.\n\nQuem entrega mais recebe de volta com juros.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1167921118964502",
+        "publicado_em": "2026-12-11T09:33:24.060205-03:00"
+      },
+      "concluido_em": "2026-12-11T09:33:24.072639-03:00"
     },
     {
       "id": "reel-20261211-1100-6c948247f5",
