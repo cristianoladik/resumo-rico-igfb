@@ -3752,7 +3752,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-rico-igfb/releases/download/fila-instagram-facebook/story-915cb81091-Habitos-Atomicos-08---Cada-habito-e-um-voto.mp4",
             "sha256": "915cb81091a876d4fd0cedbb4fc64a72580f7d23ee6681afcf74c763d9a0eba8",
             "tamanho_bytes": 11612643,
-            "duracao_segundos": 38.5
+            "duracao_segundos": 38.5,
+            "removido_da_release_em": "2026-12-12T09:33:01.403113-03:00"
           },
           "instagram": {
             "status": "publicado",
