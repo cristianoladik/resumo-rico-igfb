@@ -10957,7 +10957,7 @@
       "id": "reel-20261212-0800-813d8983fc",
       "data": "2026-12-12",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Mente Milionaria As 16 Leis do Sucesso 16 - A cobranca do casal de idosos.mp4",
         "sha256": "813d8983fcf461be40a99ac7f266f6794523bd34e1186bdd2280319d39aae39b"
@@ -10970,12 +10970,17 @@
       },
       "instagram": {
         "legenda": "Um advogado foi cobrar uma dívida e voltou sem cobrar.\n\nSe a cobrança seguisse, um casal de idosos perdia a casinha.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nÉ a última lei: trate o outro como queria ser tratado.\n\nNegócio no truque ganha uma vez.\n\nNegócio justo ganha a vida inteira.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18193040011412113",
+        "publicado_em": "2026-12-12T09:31:02.214979-03:00"
       },
       "facebook": {
         "legenda": "Um advogado foi cobrar uma dívida e voltou sem cobrar.\n\nSe a cobrança seguisse, um casal de idosos perdia a casinha.\n\nEssa lição está no livro As 16 Leis do Sucesso.\n\nÉ a última lei: trate o outro como queria ser tratado.\n\nNegócio no truque ganha uma vez.\n\nNegócio justo ganha a vida inteira.\n\nSegue a página pra ver mais livros assim: @resumoricobr",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1173392045277336",
+        "publicado_em": "2026-12-12T09:31:15.290454-03:00"
+      },
+      "concluido_em": "2026-12-12T09:31:15.302545-03:00"
     },
     {
       "id": "reel-20261212-1100-9cecb7f475",
